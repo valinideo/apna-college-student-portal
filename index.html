@@ -1,0 +1,89 @@
+
+<!-- using a lil bit of JS for only signed up user to see the video -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Website</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #video-section {
+            display: none;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to the Student Portal</h1>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        
+    </nav>
+
+    <!-- Signup Form -->
+    <h2>Signup Form</h2>
+    <form onsubmit="showVideos(event)">
+        <label>Name:</label>
+        <input type="text" required><br>
+        <label>Email:</label>
+        <input type="email" required><br>
+        <label>Password:</label>
+        <input type="password" required><br>
+        <input type="submit" value="Signup">
+    </form>
+
+    <!-- Hidden Video Section (shown after signup) -->
+    <div id="video-section">
+        <h2>Learn to Code with Apna College</h2>
+        <ul>
+            <li><a href="https://www.youtube.com/watch?v=HcOc7P5BMi4" target="_blank">HTML Tutorial</a></li>
+            <li><a href="https://www.youtube.com/watch?v=ESnrn1kAD4E" target="_blank">CSS Tutorial</a></li>
+            <li><a href="https://www.youtube.com/watch?v=irqbmMNs2Bo" target="_blank">C Language One-Shot</a></li>
+            <li><a href="https://www.youtube.com/watch?v=ihk_Xglr164" target="_blank">Python One-Shot</a></li>
+            <li><a href="https://www.youtube.com/watch?v=UmnCZ7-9yDY" target="_blank">Java One-Shot</a></li>
+            <li><a href="https://www.youtube.com/watch?v=RBSGKlAvoiM" target="_blank">DSA in C++</a></li>
+        </ul>
+
+        <h3>Watch Inside Page</h3>
+        <iframe width="400" height="250" src="https://www.youtube.com/embed/HcOc7P5BMi4" title="HTML Tutorial"></iframe>
+        <iframe width="400" height="250" src="https://www.youtube.com/embed/irqbmMNs2Bo" title="C Language One-Shot"></iframe>
+        <iframe width="400" height="250" src="https://www.youtube.com/embed/ihk_Xglr164" title="Python One-Shot"></iframe>
+        <iframe width="400" height="250" src="https://www.youtube.com/embed/UmnCZ7-9yDY" title="Java One-Shot"></iframe>
+    </div>
+
+    <!-- Topics Table -->
+    <h2>Topics Covered</h2>
+    <table>
+        <tr>
+            <th>Topic</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Signup Form</td>
+            <td>Collects student info</td>
+        </tr>
+        <tr>
+            <td>Video Access</td>
+            <td>Only available after signup</td>
+        </tr>
+        <tr>
+            <td>Embedded Tutorials</td>
+            <td>Watch videos directly</td>
+        </tr>
+    </table>
+
+    <!-- JavaScript to simulate login -->
+    <script>
+        function showVideos(event) {
+            event.preventDefault(); // Prevent form reload
+            document.getElementById("video-section").style.display = "block";
+            alert("Signup successful! You can now watch the videos.");
+        }
+    </script>
+
+</body>
+</html>
